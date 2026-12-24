@@ -11,9 +11,11 @@ const APP = {
 
     nombre: "FlujIng",
 
-    version: "1.0.7",
+    version: "1.2.2",
 
-    apk: "https://github.com/cmmassone/flujing-app/releases/download/v1.0.7/FlujIng_V107.apk",
+    apk: "https://github.com/cmmassone/flujing-app/releases/download/v1.2.2/FlujIng_V122.apk",
+
+    windows: "https://github.com/cmmassone/flujing-app/releases/download/v1.2.2/FlujIng_Windows_Setup_V122.exe",
 
     androidMinimo: "Android 8.0",
 
@@ -50,11 +52,23 @@ document.addEventListener("DOMContentLoaded", () => {
         btnVersion.textContent = APP.version;
     }
 
-    // Botón APK
+    // Descargas Android y Windows
     const apk = document.getElementById("apk");
 
     if (apk) {
         apk.href = APP.apk;
+    }
+
+    const windows = document.getElementById("windows");
+
+    if (windows) {
+        windows.href = APP.windows;
+    }
+
+    const windowsVersion = document.getElementById("windowsVersion");
+
+    if (windowsVersion) {
+        windowsVersion.textContent = APP.version;
     }
 
     // Videos
@@ -70,52 +84,10 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
 /*=========================
-    DETECTAR ANDROID
+    DESCARGAS MULTIPLATAFORMA
 =========================*/
 
-const esAndroid = /Android/i.test(navigator.userAgent);
-
-const esIOS = /iPhone|iPad|iPod/i.test(navigator.userAgent);
-
-const boton = document.getElementById("apk");
-
-if (boton) {
-
-    boton.addEventListener("click", (e) => {
-
-        if (esAndroid) {
-
-            return;
-
-        }
-
-        e.preventDefault();
-
-        if (esIOS) {
-
-            alert(
-
-                `La aplicación FlujIng actualmente está disponible únicamente para Android.
-
-Para utilizar el equipo deberá instalar la aplicación desde un dispositivo Android.`
-
-            );
-
-            return;
-
-        }
-
-        alert(
-
-            `La aplicación FlujIng fue desarrollada para Android.
-
-Si está utilizando una computadora, descargue la aplicación desde un teléfono Android escaneando el código QR del producto.`
-
-        );
-
-    });
-
-}
+// Los enlaces permiten descargar el APK en Android y el instalador EXE en Windows.
 
 
 /*=========================

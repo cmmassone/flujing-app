@@ -9,7 +9,7 @@
     <title>FlujIng | Sistema para estudios de Uroflujometría</title>
 
     <meta name="description"
-        content="FlujIng - Sistema para estudios de Uroflujometría. Descargue la aplicación Android, consulte el manual y acceda a los videos de funcionamiento.">
+        content="FlujIng - Sistema para estudios de Uroflujometría. Descargue la aplicación para Android o Windows, consulte el manual y acceda a los videos de funcionamiento.">
 
     <link rel="stylesheet" href="style.css">
 
@@ -55,14 +55,25 @@
 
             </p>
 
-            <a id="apk" class="download-btn">
-                <i class="fa-brands fa-android"></i>
-                <div class="btn-info">
-                    <span class="btn-text">Descargar aplicación</span>
-                    <span class="btn-version">Versión <span id="btnVersion"></span></span>
-                </div>
+            <div class="download-options">
+                <a id="apk" class="download-btn"
+                   href="https://github.com/cmmassone/flujing-app/releases/download/v1.2.2/FlujIng_V122.apk">
+                    <i class="fa-brands fa-android"></i>
+                    <div class="btn-info">
+                        <span class="btn-text">Descargar para Android</span>
+                        <span class="btn-version">Versión <span id="btnVersion"></span></span>
+                    </div>
+                </a>
 
-            </a>
+                <a id="windows" class="download-btn"
+                   href="https://github.com/cmmassone/flujing-app/releases/download/v1.2.2/FlujIng_Windows_Setup_V122.exe">
+                    <i class="fa-brands fa-windows"></i>
+                    <div class="btn-info">
+                        <span class="btn-text">Descargar para Windows</span>
+                        <span class="btn-version">Versión <span id="windowsVersion"></span></span>
+                    </div>
+                </a>
+            </div>
         </div>
 
     </header>
